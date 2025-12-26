@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #1c1c1c;
+  color: #eaeaea;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.navbar a {
+  color: #ccc;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+/* GLOBAL */
+.section {
+  padding: 80px 60px;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  width: 90%;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 56px;
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 32px;
+  border: 1px solid #fff;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 30px;
+}
+
+.hero-img img {
+  width: 280px;
+  border-radius: 20px;
+  background: #b0c4d4;
+}
+
+/* ABOUT */
+.about-text {
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.skills {
+  display: flex;
+  gap: 30px;
+}
+
+.skill-card {
+  background: #262626;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  flex: 1;
+}
+
+.skill-card i {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* PROJECTS */
+.projects {
+  display: flex;
+  gap: 30px;
+}
+
+.project-card {
+  flex: 1;
+  background: #262626;
+  padding: 40px;
+  border-radius: 18px;
+  text-decoration: none;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.project-card i {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+/* CONTACT */
+.social-links {
+  display: flex;
+  gap: 30px;
+}
+
+.social-links a {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 24px;
+}
+
+.social-links a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+}
+
+/* ANIMATIONS */
+.fade-in {
+  animation: fade 1.2s ease forwards;
+}
+
+.slide-up {
+  animation: slideUp 1.2s ease forwards;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero, .skills, .projects {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
